@@ -17,10 +17,9 @@ export default function LeadershipPage() {
     const directors = [
     ...(level("founder").visible ? leadersAt("founder") : []),
     ...(level("patron").visible ? leadersAt("patron") : []),
-    ...(level("director").visible ? leadersAt("director") : []),
   ];
   const coDirectors = [
-    ...(level("co-founder").visible ? leadersAt("co-founder") : []),
+    ...(level("founder").visible ? leadersAt("co-founder") : []),
     ...(level("co-director").visible ? leadersAt("co-director") : []),
   ];
   const heads = level("department-head").visible ? leadersAt("department-head") : [];
