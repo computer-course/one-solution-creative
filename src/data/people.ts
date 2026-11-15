@@ -9,7 +9,7 @@
  * Never add private contact details (personal phone, home address, etc.).
  */
 
-export type LeadershipLevel = "director" | "co-founder" | "co-director" | "department-head" | "team-lead";
+export type LeadershipLevel = "founder" | "patron" | "director" | "co-founder" | "co-director" | "department-head" | "team-lead";
 
 export type DepartmentSlug =
   | "it"
@@ -50,28 +50,29 @@ export interface Person {
 export const people: Person[] = [
   // ───────────── Leadership ─────────────
   {
+    id: "mahendra-singh",
+    name: "Mr. Mahendra Singh",
+    title: "Founder",
+    leadership: "founder",
+    photo: "",
+    bio: "",
+    background: "",
+    focus: [],
+    linkedin: "",
+  },
+  {
     id: "himmat-singh-dewal",
     name: "Himmat Singh Dewal",
-    title: "Director",
-    leadership: "director",
-    photo: "/images/people/himmat-singh-dewal.jpg", // low resolution (200px) — replace with a larger file when available
+    title: "Patron",
+    leadership: "patron",
+    photo: "/images/people/himmat-singh-dewal.jpg",
     photoPosition: "50% 30%",
     bio: "",
     background: "",
     focus: [],
     linkedin: "",
-    affiliation: "Police Service",
-    showAffiliation: false, // set true to display the line above on the profile
-  },
-  {
-    id: "mahendra-gurjar",
-    name: "Mr. Mahendra Gurjar",
-    title: "Co-Founder",
-    leadership: "co-founder",
-    photo: "",
-    bio: "",
-    focus: [],
-    linkedin: "",
+    affiliation: "Assistant Superintendent of Police",
+    showAffiliation: true,
   },
   {
     id: "ajay-singh-amera",
@@ -133,17 +134,17 @@ export const leadershipLevels: {
   visible: boolean;
 }[] = [
   {
-    level: "director",
-    label: "Director",
-    plural: "Director",
-    summary: "Sets the company's vision, priorities and long-term direction.",
+    level: "founder",
+    label: "Founder",
+    plural: "Founder",
+    summary: "Founded the company and sets its vision and long-term direction.",
     visible: true,
   },
   {
-    level: "co-founder",
-    label: "Co-Founder",
-    plural: "Co-Founders",
-    summary: "Helped establish the company and continues to shape its growth.",
+    level: "patron",
+    label: "Patron",
+    plural: "Patron",
+    summary: "Guides and supports the company as its patron.",
     visible: true,
   },
   {

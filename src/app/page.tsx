@@ -26,7 +26,7 @@ function Heading({ eyebrow, title, text, href, label }: { eyebrow: string; title
 }
 
 export default function HomePage() {
-  const leaders = [...leadersAt("director"), ...leadersAt("co-founder"), ...leadersAt("co-director")].slice(0, 4);
+  const leaders = [...leadersAt("founder"), ...leadersAt("co-founder"), ...leadersAt("patron"), ...leadersAt("co-director")].slice(0, 4);
   const work = featuredProjects();
   return (
     <div className="home">
