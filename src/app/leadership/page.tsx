@@ -19,8 +19,7 @@ export default function LeadershipPage() {
     ...(level("patron").visible ? leadersAt("patron") : []),
   ];
   const coDirectors = [
-    ...(level("founder").visible ? leadersAt("co-founder") : []),
-    ...(level("co-director").visible ? leadersAt("co-director") : []),
+    ...(level("co-founder").visible ? leadersAt("co-founder") : []),
   ];
   const heads = level("department-head").visible ? leadersAt("department-head") : [];
   const leads = level("team-lead").visible ? leadersAt("team-lead") : [];
@@ -48,7 +47,7 @@ export default function LeadershipPage() {
       {coDirectors.length > 0 && (
         <section className="section alt">
           <div className="container">
-            <SectionHeading eyebrow="Board" title="Founders & Co-Directors" text="Working alongside the Founder on strategy, governance and growth." />
+            <SectionHeading eyebrow="Board" title="Founders & Co-Founders" text="Working alongside the Founder on strategy, governance and growth." />
             <div className="grid leader-wide-grid">{coDirectors.map((p) => <LeadershipProfile key={p.id} person={p} wide />)}</div>
           </div>
         </section>

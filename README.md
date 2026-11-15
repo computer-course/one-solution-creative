@@ -24,7 +24,7 @@ Requires Node.js 20 or newer.
 | What | File |
 | --- | --- |
 | Company name, email, phone, address, WhatsApp, social links, year, registration | `src/data/site.ts` |
-| **All people** — Director, Co-Directors, department heads, team members | `src/data/people.ts` |
+| **All people** — Director, Co-Founders, department heads, team members | `src/data/people.ts` |
 | Departments / teams (add, rename, hide) | `src/data/teams.ts` |
 | Services and their detail pages | `src/data/services.ts` |
 | Industries | `src/data/industries.ts` |
@@ -59,7 +59,7 @@ Add an entry to `people` in `src/data/people.ts`:
 },
 ```
 
-To list someone on the Leadership page add `leadership: "director" | "co-director" | "department-head" | "team-lead"`.
+To list someone on the Leadership page add `leadership: "director" | "co-founder" | "department-head" | "team-lead"`.
 
 Portraits: 4:5 ratio, at least 800×1000 px. Without a photo a monogram is shown.
 

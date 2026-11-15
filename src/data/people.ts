@@ -9,7 +9,7 @@
  * Never add private contact details (personal phone, home address, etc.).
  */
 
-export type LeadershipLevel = "founder" | "patron" | "director" | "co-founder" | "co-director" | "department-head" | "team-lead";
+export type LeadershipLevel = "founder" | "patron" | "director" | "co-founder" | "co-founder" | "department-head" | "team-lead";
 
 export type DepartmentSlug =
   | "it"
@@ -77,8 +77,8 @@ export const people: Person[] = [
   {
     id: "ajay-singh-amera",
     name: "Dr. Ajay Singh Amera",
-    title: "Co-Director",
-    leadership: "co-director",
+    title: "Co-Founder",
+    leadership: "co-founder",
     photo: "/images/people/ajay-singh-amera.jpg",
     photoPosition: "50% 0%",
     bio: "",
@@ -148,9 +148,9 @@ export const leadershipLevels: {
     visible: true,
   },
   {
-    level: "co-director",
-    label: "Co-Director",
-    plural: "Co-Directors",
+    level: "co-founder",
+    label: "Co-Founder",
+    plural: "Co-Founders",
     summary: "Supports strategy, governance and the growth of the company.",
     visible: true,
   },
