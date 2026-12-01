@@ -5,7 +5,7 @@
  */
 export const site = {
   name: "One Solution Creative",
-  legalName: "", // Official registered company name, if different
+  legalName: "One Solution Creative", // Official registered company name, if different
   tagline: "One Partner. Every Digital Possibility.",
   secondaryTagline: "Technology, Creativity & Growth — Connected.",
   description:
@@ -13,12 +13,12 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
 
   // --- Verified company details (empty = hidden) ---
-  yearEstablished: "",
+  yearEstablished: "2026",
   registration: "", // e.g. CIN / GST / registration number
-  email: "",
-  phone: "",
-  whatsapp: "", // digits only with country code, e.g. 919876543210
-  address: "",
+  email: "info@onesolutioncreative.com",
+  phone: "9511595855",
+  whatsapp: "919511595855", // digits only with country code, e.g. 919876543210
+  address: "Abu Road, Sirohi, Rajasthan - 307026",
   recruitmentEmail: "",
 
   social: {
