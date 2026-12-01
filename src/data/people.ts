@@ -96,14 +96,6 @@ export const people: Person[] = [
     department: "admissions",
     focus: ["Admission guidance", "Student counselling"],
   },
-  {
-    id: "admission-counsellor-2",
-    name: "Mr. Xtz",
-    title: "Admission Counsellor",
-    department: "admissions",
-    focus: ["Admission guidance", "Student counselling"],
-    placeholder: true, // replace the name, then remove this line to publish
-  },
 
   // ───────────── IT team ─────────────
   {
@@ -116,9 +108,9 @@ export const people: Person[] = [
     focus: ["Social media", "Content"],
   },
   {
-    id: "gulasha",
-    name: "Mr. Gulasha",
-    photo: "/images/people/gulasha.jpg",
+    id: "gulshan",
+    name: "Mr. Gulshan Kumar",
+    photo: "/images/people/gulshan.png",
     photoPosition: "50% 20%",
     title: "Web Developer",
     department: "it",
